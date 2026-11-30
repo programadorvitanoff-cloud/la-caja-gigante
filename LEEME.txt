@@ -1,0 +1,18 @@
+LA CAJA GIGANTE - pizza 3D
+
+COMO ABRIRLA
+1. Descomprimi el ZIP.
+2. Hace doble clic en index.html (se abre en tu navegador).
+Necesita un navegador actualizado (Chrome, Edge, Firefox o Safari).
+Puede tardar unos segundos en cargar.
+Con internet se ven las tipografias originales; sin internet usa otras similares.
+
+COMO SUBIRLA A UNA WEB
+Subi el archivo index.html a tu hosting. Es lo unico que hace falta.
+
+COMO MODIFICARLA (opcional)
+Edita los archivos de codigo/src y despues ejecuta: python3 codigo/armar.py
+  5_pizza.js   sabores, descripciones e ingredientes
+  6_scene.js   mesa, ambiente y texto impreso en la caja
+  7_app.js     movimiento, clics y camaras
+  page.html    titulos, botones y colores
